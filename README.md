@@ -18,7 +18,7 @@ El panel compara un muro de piedra con su cuadrícula de 100 × 67 glifos. El ej
 
 ## Instalación
 
-1. Clona este repositorio privado con tu cuenta de GitHub.
+1. Clona este repositorio o descarga su código desde GitHub.
 2. Copia la carpeta `addons/glyph_engine` a la raíz del proyecto Godot .NET que lo va a usar.
 3. En el `.csproj` del proyecto anfitrión, activa `<ImplicitUsings>enable</ImplicitUsings>` si todavía no está activo. Compila el proyecto antes de activar **Glyph Engine** en **Proyecto → Ajustes del proyecto → Plugins**.
 4. Abre **Glyph Engine** en el panel inferior del editor.
