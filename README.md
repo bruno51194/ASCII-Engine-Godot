@@ -15,3 +15,11 @@ Glyph Engine es un addon C# para Godot 4.4.1 .NET. Convierte PNG transparentes y
 - Para una animación, activa **Hoja de sprites** e indica columnas, filas, márgenes y separación. La lectura avanza de izquierda a derecha por filas. Puedes elegir un rango, ajustar FPS, estabilidad y pivote, y comparar ambas vistas con la barra de fotogramas.
 - Guarda la animación como `.tres` y asígnala a **Animation** en un nodo `GlyphAnimationPlayer2D`. Usa **Abrir animación…** y **Reimportar y guardar** para actualizarla tras editar el PNG original.
 - Los recursos guardados incluyen su atlas y se pueden ejecutar sin el PNG de origen. Si vas a reimportarlos, mantén el PNG en su ruta original.
+
+## Licencia y créditos
+
+Glyph Engine se distribuye bajo la [licencia MIT](LICENSE). Al redistribuir el addon o partes sustanciales de su código, incluye el aviso de copyright de Bruno (`bruno51194`) y el texto de la licencia. La carpeta `addons/glyph_engine` lleva su propia copia de `LICENSE` para que el aviso acompañe al addon cuando se instale en otro proyecto.
+
+Si usas Glyph Engine para crear recursos, se agradece esta mención en los créditos, la documentación o la página del proyecto.
+
+> Creado con Glyph Engine para Godot, de Bruno (bruno51194).
