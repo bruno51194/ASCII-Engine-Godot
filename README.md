@@ -2,6 +2,12 @@
 
 Glyph Engine es un addon C# para Godot 4.4.1 .NET. Convierte PNG transparentes y hojas de sprites en recursos de glifos y los dibuja con instancias 2D.
 
+## Vista previa
+
+![Ciclo de caminata con los sprites originales a la izquierda y el render de Glyph Engine a la derecha](docs/glyph-walk-comparison.gif)
+
+Ciclo de 24 fotogramas convertido y dibujado en Godot 4.4.1 .NET. El modelo base es de Quaternius y se distribuye bajo CC0 1.0. [Universal Base Characters](https://quaternius.com/packs/universalbasecharacters.html)
+
 ## Instalación
 
 1. Clona este repositorio privado con tu cuenta de GitHub.
