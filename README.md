@@ -4,9 +4,17 @@ Glyph Engine es un addon C# para Godot 4.4.1 .NET. Convierte PNG transparentes y
 
 ## Vista previa
 
-![Ciclo de caminata con los sprites originales a la izquierda y el render de Glyph Engine a la derecha](docs/glyph-walk-comparison.gif)
+### Animación de una hoja de sprites
 
-Ciclo de 24 fotogramas convertido y dibujado en Godot 4.4.1 .NET. El modelo base es de Quaternius y se distribuye bajo CC0 1.0. [Universal Base Characters](https://quaternius.com/packs/universalbasecharacters.html)
+![El panel de Glyph Engine reproduce el personaje y su versión en glifos lado a lado](docs/glyph-walk-comparison.gif)
+
+Caminata de 24 fotogramas a 24 FPS, capturada en el panel de Glyph Engine con resolución 100, densidad 2 y estabilidad 0,35. Modelo base de Quaternius bajo CC0 1.0. [Universal Base Characters](https://quaternius.com/packs/universalbasecharacters.html)
+
+### Conversión de una imagen estática
+
+![Muro de piedra original y su conversión en glifos en el panel de Glyph Engine](docs/glyph-wall-comparison.png)
+
+El panel compara un muro de piedra con su cuadrícula de 100 × 67 glifos. El ejemplo usa resolución 100 y densidad 2.
 
 ## Instalación
 
@@ -16,6 +24,8 @@ Ciclo de 24 fotogramas convertido y dibujado en Godot 4.4.1 .NET. El modelo base
 4. Abre **Glyph Engine** en el panel inferior del editor.
 
 ## Uso
+
+Consulta la [guía de configuración](docs/guia-de-configuracion.md) para ver qué hace cada control del panel y cómo preparar el recurso para una escena.
 
 - Para una imagen estática, abre un PNG, ajusta resolución y densidad o pulsa **Sugerir ajustes**, y guarda un `.tres`. Asigna el recurso a **Asset** en un nodo `GlyphRenderer2D`.
 - Para una animación, activa **Hoja de sprites** e indica columnas, filas, márgenes y separación. La lectura avanza de izquierda a derecha por filas. Puedes elegir un rango, ajustar FPS, estabilidad y pivote, y comparar ambas vistas con la barra de fotogramas.
